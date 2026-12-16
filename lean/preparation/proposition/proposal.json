@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Lemma 4.3 . The independence polynomial satisfies \\log I_{d}(c)=nF+O\\left(n\\frac{\\log d}{d}\\right), (4.5) where F=-2\\log p-\\frac{3}{2}(1-p).",
+      "id": "subcube-14",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop,\n    |Real.log (gkwI (d := d) ∅ gkwC) -\n      gkwN d * (-2 * Real.log gkwP - (3/2)*(1-gkwP))| ≤ C * gkwN d * Real.log d / d",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-e9766aa7e0d4cb798fdd85beebc917b78c1d95f0",
+  "reading": {
+    "en": {
+      "contribution": "Logarithm of the square packing partition function.",
+      "credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+      "motivation": "The estimate converts local vacancy information into a global count.",
+      "statement": "At $t=c$, $\\log I_\\varnothing(c)=n(-2\\log p-3(1-p)/2)+O(n\\log d/d)$.",
+      "title": "Logarithm of the square packing partition function"
+    },
+    "zh": {
+      "contribution": "正方形填充配分函数的对数。",
+      "credit": "Guo、Kuang 和 Wang 在原文中给出了证明。",
+      "motivation": "该估计把局部空置概率转化为整体计数。",
+      "statement": "在 $t=c$ 时，$\\log I_\\varnothing(c)=n(-2\\log p-3(1-p)/2)+O(n\\log d/d)$。",
+      "title": "正方形填充配分函数的对数"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-083419-7DC3-GKWPackingLogEstimate",
+  "review_scope": {
+    "boundary_cases": "The empty packing contributes one.",
+    "correspondence": {
+      "conclusion": "At $t=c$, $\\log I_\\varnothing(c)=n(-2\\log p-3(1-p)/2)+O(n\\log d/d)$.",
+      "correspondence": "The absolute difference implements the two-sided error term for the logarithm.",
+      "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$.",
+      "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$.",
+      "reviewer": "site-review-R61JTTyqGQ9Ex23sxtzDSmzLxVQnrLruUnceOqSsrgE",
+      "scope": "p. 13, Lemma 4.3",
+      "source_statement": "Lemma 4.3 . The independence polynomial satisfies \\log I_{d}(c)=nF+O\\left(n\\frac{\\log d}{d}\\right), (4.5) where F=-2\\log p-\\frac{3}{2}(1-p)."
+    },
+    "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+    "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$. For $d\\ge2$, put $D=\\binom d2$ and $0\\le t\\le c=(1-p)/p^4$. Sample disjoint square families $B$ proportionally to weight $(t/D)^{|B|}$. Write $I_U(t)$ for the total weight avoiding $U$ and $P_{t,U}(v)=I_{U\\cup\\{v\\}}(t)/I_U(t)$.",
+    "nonvacuity": "The partition function is positive by the empty packing.",
+    "preparer": "site-publication-e9766aa7e0d4cb798fdd85beebc917b78c1d95f0",
+    "reviewer": "site-review-R61JTTyqGQ9Ex23sxtzDSmzLxVQnrLruUnceOqSsrgE",
+    "source_sha256": "bdfacef07407b8dd018a1d5afff86d285f25ef9e7acaee9b2de31c4fe40a309c",
+    "target_digest": "5daf40944ca83733404bb2bd6b6eacb7cee598decba9418a4f333dcbdd7596a4"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Manting Guo",
+      "Peiru Kuang",
+      "Yan Wang"
+    ],
+    "locator": "p. 13, Lemma 4.3",
+    "path": "README.md",
+    "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+    "revision": "e9766aa7e0d4cb798fdd85beebc917b78c1d95f0",
+    "sha256": "bdfacef07407b8dd018a1d5afff86d285f25ef9e7acaee9b2de31c4fe40a309c"
+  },
+  "source_digest": "bdfacef07407b8dd018a1d5afff86d285f25ef9e7acaee9b2de31c4fe40a309c",
+  "sources": {
+    "README.md": {
+      "sha256": "bdfacef07407b8dd018a1d5afff86d285f25ef9e7acaee9b2de31c4fe40a309c"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\nopen scoped Classical\n\nabbrev GKWPoint (q d : ℕ) := Fin d → Fin q\n\ndef gkwCube {q d : ℕ} (B : Set (GKWPoint q d)) (r : ℕ) : Prop :=\n  ∃ (S : Finset (Fin d)) (a : GKWPoint q d),\n    S.card = r ∧ B = {x | ∀ i, i ∉ S → x i = a i}\n\ndef gkwPartitions (q d : ℕ) (D : Set ℕ) (A : Set (GKWPoint q d)) :=\n  {P : Set (Set (GKWPoint q d)) |\n    (∀ B ∈ P, ∃ r ∈ D, gkwCube B r) ∧\n    P.Pairwise Disjoint ∧ ⋃₀ P = A}\n\nnoncomputable def gkwF (q d : ℕ) (D : Set ℕ) : ℝ :=\n  (gkwPartitions q d D Set.univ).ncard\n\nnoncomputable def gkwN (d : ℕ) : ℝ := (2 : ℝ)^(d-1)\nnoncomputable def gkwP : ℝ := Real.sqrt 3 - 1\nnoncomputable def gkwAlpha : ℝ := (1 - gkwP) / 2\nnoncomputable def gkwGamma : ℝ := -Real.log gkwP - gkwAlpha\nnoncomputable def gkwCount {q d : ℕ} (P : Set (Set (GKWPoint q d))) (r : ℕ) :=\n  {B ∈ P | gkwCube B r}.ncard\n\nnoncomputable def gkwCovered {q d : ℕ} (P : Set (Set (GKWPoint q d))) (I : Set ℕ) :=\n  {v | ∃ B ∈ P, v ∈ B ∧ ∃ r ∈ I, gkwCube B r}.ncard\n\nnoncomputable def gkwProb {q d : ℕ} (D : Set ℕ)\n    (E : Set (Set (GKWPoint q d)) → Prop) : ℝ :=\n  ({P ∈ gkwPartitions q d D Set.univ | E P}.ncard : ℝ) / gkwF q d D\n\ndef gkwSide {d : ℕ} (v : GKWPoint 2 d) : ℕ :=\n  (∑ i, (v i).val) % 2\n\ndef gkwBalanced {d : ℕ} (A : Set (GKWPoint 2 d)) (b : ℕ) : Prop :=\n  ∀ j : ℕ, j < 2 → {v ∈ A | gkwSide v = j}.ncard = b\n\nnoncomputable def gkwPsi (q x : ℝ) : ℝ :=\n  Real.log (1 + q/2)/2 - x - (1-2*x)/2 * Real.log (1-2*x) - x * Real.log q\nnoncomputable def gkwC : ℝ := (1-gkwP) / gkwP^4\nnoncomputable def gkwRho (d : ℕ) : ℝ := (Real.log d / d)^(1/3:ℝ)\n\ndef gkwPack {d : ℕ} (U : Set (GKWPoint 2 d)) (B : Set (Set (GKWPoint 2 d))) :=\n  B.Pairwise Disjoint ∧ ∀ F ∈ B, gkwCube F 2 ∧ Disjoint F U\n\nnoncomputable def gkwI {d : ℕ} (U : Set (GKWPoint 2 d)) (t : ℝ) :=\n  ∑ B : Set (Set (GKWPoint 2 d)), if gkwPack U B then\n    (t / Nat.choose d 2) ^ B.ncard else (0:ℝ)\n\nnoncomputable def gkwVac {d : ℕ} (t : ℝ) (U : Set (GKWPoint 2 d)) (v : GKWPoint 2 d) :=\n  gkwI (insert v U) t / gkwI U t\n\nnoncomputable def gkwDeg {d : ℕ} (A : Set (GKWPoint 2 d)) (v : GKWPoint 2 d) :=\n  {w ∈ A | {i | w i ≠ v i}.ncard = 1}.ncard\n\ndef wishpool_target_prop : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop,\n    |Real.log (gkwI (d := d) ∅ gkwC) -\n      gkwN d * (-2 * Real.log gkwP - (3/2)*(1-gkwP))| ≤ C * gkwN d * Real.log d / d\n",
+    "state": "preparing",
+    "target_digest": "5daf40944ca83733404bb2bd6b6eacb7cee598decba9418a4f333dcbdd7596a4"
+  },
+  "target_id": "proposition"
+}

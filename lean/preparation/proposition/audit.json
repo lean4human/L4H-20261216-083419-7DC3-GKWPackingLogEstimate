@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty packing contributes one to the sum.",
+      "clause": "subcube-14",
+      "conclusion": "The difference from the main term is bounded in both directions.",
+      "definitions": "The activity is the printed constant for the largest value.",
+      "dependencies": "Uses the natural logarithm and finite sums.",
+      "hypotheses": "Only a large dimension is assumed in the target.",
+      "nonvacuity": "The partition function is at least one, so the logarithm is defined.",
+      "quantifiers": "One positive constant serves all large dimensions.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "535c73bd768f5fab86ab277f8cb2d9742540f74fde5461945568237a2cde6cf1",
+  "repository": "lean4human/L4H-20261216-083419-7DC3-GKWPackingLogEstimate",
+  "reviewer_operation": "site-review-R61JTTyqGQ9Ex23sxtzDSmzLxVQnrLruUnceOqSsrgE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The lemma gives the logarithm of the partition function at the largest activity up to an error. The target bounds the absolute difference from the printed main term by a constant times the printed error for all large dimensions.",
+  "source_digest": "bdfacef07407b8dd018a1d5afff86d285f25ef9e7acaee9b2de31c4fe40a309c",
+  "target_id": "proposition"
+}
