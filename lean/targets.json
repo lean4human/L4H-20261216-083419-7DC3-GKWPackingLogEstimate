@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DC3-GKWPackingLogEstimate",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5daf40944ca83733404bb2bd6b6eacb7cee598decba9418a4f333dcbdd7596a4",
+      "source": {
+        "revision": "e9766aa7e0d4cb798fdd85beebc917b78c1d95f0",
+        "path": "README.md",
+        "sha256": "bdfacef07407b8dd018a1d5afff86d285f25ef9e7acaee9b2de31c4fe40a309c",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 13, Lemma 4.3",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "At $t=c$, $\\log I_\\varnothing(c)=n(-2\\log p-3(1-p)/2)+O(n\\log d/d)$.",
+          "title": "Logarithm of the square packing partition function",
+          "value": "The estimate converts local vacancy information into a global count."
+        },
+        "zh": {
+          "statement": "在 $t=c$ 时，$\\log I_\\varnothing(c)=n(-2\\log p-3(1-p)/2)+O(n\\log d/d)$。",
+          "title": "正方形填充配分函数的对数",
+          "value": "该估计把局部空置概率转化为整体计数。"
+        }
+      }
+    }
+  }
 }
